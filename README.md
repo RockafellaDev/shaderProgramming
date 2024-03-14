@@ -9,5 +9,5 @@ Controls:
 - Hold '3' to disable Spot Lights
 - Hold '4' to disable Normal Mapping
 ```
-![screenshot](https://github.com/Shader-Programming/coursework-start-point-TomHarrison001/blob/main/screenshot.png)
+![screenshot](https://github.com/TomHarrison001/shaderProgramming/blob/main/screenshot.png)
 <br/>
