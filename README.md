@@ -1,5 +1,5 @@
-# coursework-start-point-TomHarrison001
-coursework-start-point-TomHarrison001 created by GitHub Classroom
+# coursework-start-point
+coursework-start-point created by GitHub Classroom
 
 ```
 Controls:
@@ -9,5 +9,5 @@ Controls:
 - Hold '3' to disable Spot Lights
 - Hold '4' to disable Normal Mapping
 ```
-![screenshot](https://github.com/TomHarrison001/shaderProgramming/blob/main/screenshot.png)
+![screenshot](https://github.com/RockafellaDev/shaderProgramming/blob/main/screenshot.png)
 <br/>
